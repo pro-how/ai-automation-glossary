@@ -4,9 +4,9 @@
 
 ## Data
 
-**What it means:** In the context of AI, data refers to the information your business generates and stores — customer records, transaction history, emails, documents, website analytics, and more. AI tools learn from data, make decisions based on data, and produce better results when fed better data.
+**What it means:** In the context of AI, data refers to the information your business generates and stores: customer records, transaction history, emails, documents, website analytics, and more. AI tools learn from data, make decisions based on data, and produce better results when fed better data.
 
-**In plain English:** The raw information your business runs on — and what AI needs to work well.
+**In plain English:** The raw information your business runs on, and what AI needs to work well.
 
 **Why it matters for your business:** Garbage in, garbage out. If your customer data is messy, incomplete, or scattered across five different places, AI tools will produce unreliable results. Cleaning up and organizing your data is usually the first step to making AI useful.
 
@@ -18,9 +18,9 @@
 
 **What it means:** A process where a pre-trained AI model is further trained on a specific dataset to make it better at a particular task or domain. Instead of building a model from scratch, you take an existing model and teach it to behave more specifically for your use case.
 
-**In plain English:** Teaching an AI model to specialize in something — like training a generalist employee to become an expert in your industry.
+**In plain English:** Teaching an AI model to specialize in something, like training a generalist employee to become an expert in your industry.
 
-**Why it matters for your business:** Fine-tuning is generally not something small business owners do themselves — it requires technical expertise and data. But you may encounter vendors offering "fine-tuned models" for specific industries (legal, medical, real estate). Understanding the term helps you evaluate those claims.
+**Why it matters for your business:** Fine-tuning is generally not something small business owners do themselves: it requires technical expertise and data. But you may encounter vendors offering "fine-tuned models" for specific industries (legal, medical, real estate). Understanding the term helps you evaluate those claims.
 
 **Related terms:** Foundational model, Training data, Model
 
@@ -40,11 +40,11 @@
 
 ## Function Calling
 
-**What it means:** A capability that allows an AI model to trigger specific actions or retrieve specific data from external systems — rather than just generating text. When an AI uses function calling, it can look up a customer record, check a calendar, or send an email as part of a conversation.
+**What it means:** A capability that allows an AI model to trigger specific actions or retrieve specific data from external systems, rather than just generating text. When an AI uses function calling, it can look up a customer record, check a calendar, or send an email as part of a conversation.
 
 **In plain English:** How an AI connects its intelligence to the real tools and data in your business.
 
-**Why it matters for your business:** Function calling is what makes AI agents genuinely useful. Without it, AI can only talk. With it, AI can act — pulling information, updating records, and completing tasks inside your existing software.
+**Why it matters for your business:** Function calling is what makes AI agents genuinely useful. Without it, AI can only talk. With it, AI can act: pulling information, updating records, and completing tasks inside your existing software.
 
 **Related terms:** Agent, API, Integration, Workflow
 
